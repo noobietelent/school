@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація користувача</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Реєстрація користувача</h1>
+
+    <form id="registrationForm">
+        <div class="form-group">
+            <label for="firstName">Ім'я:</label>
+            <input type="text" id="firstName" name="firstName" required minlength="2">
+        </div>
+
+        <div class="form-group">
+            <label for="lastName">Прізвище:</label>
+            <input type="text" id="lastName" name="lastName" required minlength="2">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Електронна пошта:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" minlength="8" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="passwordApproval">Підтвердження пароля:</label>
+            <input type="password" id="passwordApproval" name="passwordApproval" minlength="8" required>
+        </div>
+
+        <div class="form-group">
+            <label for="dateB">Дата народження:</label>
+            <input type="date" id="dateB" name="dateB" required>
+        </div>
+
+        <div class="form-group">
+            <label>Стать:</label>
+            <input type="radio" id="M" name="gender" value="Чоловіча" required>
+            <label for="M">Чоловіча</label>
+            <input type="radio" id="F" name="gender" value="Жіноча" required>
+            <label for="F">Жіноча</label>
+        </div>
+
+        <div class="form-group">
+            <label for="country">Країна:</label>
+            <select id="country" name="country" required>
+                <option value="Україна">Україна</option>
+                <option value="США">США</option>
+                <option value="Німеччина">Німеччина</option>
+                <option value="Польща">Польща</option>
+                <option value="Болгарія">Болгарія</option>
+                <option value="Румунія">Румунія</option>
+                <option value="Молдова">Молдова</option>
+                <option value="Угорщина">Угорщина</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="abtSelf">Інформація про себе:</label>
+            <textarea id="abtSelf" name="abtSelf" rows="4" cols="50"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Чи погоджуєтесь Ви з умовами реєстрації?</label>
+            <input type="checkbox" id="y" name="y">
+            <label for="y">Так</label>
+            <input type="checkbox" id="n" name="n">
+            <label for="n">Ні</label>
+        </div>
+
+        <div>
+            <button class="button" type="submit">Зареєструватися</button>
+        </div>
+    </form>
+
+    <div id="result"></div>
+
+</body>
+</html>

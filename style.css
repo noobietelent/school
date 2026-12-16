@@ -1,0 +1,28 @@
+/* Створіть оформлення сторінки та форми самостійно */
+.form-group {
+	font-family: arial, sans-serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	border-radius: 25px;
+	border: groove 5px;
+}
+
+.button {
+	margin: 0 auto;
+    display: block;
+    color: green;
+    border: solid 1px;
+    background: lime;   
+}
+.button:hover {
+	font-size: 25px;
+}
+
+#result {
+    white-space: pre-line;
+    margin-top: 20px;
+    font-weight: bold;
+}
